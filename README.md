@@ -2,6 +2,8 @@
 
 An intelligent simulation system for elevator control using different scheduling algorithms to improve service efficiency and reduce waiting time.
 
+![Project Image](Real-Time%20Elevator%20Control%20System%20Using%20FOFO.png)
+
 ---
 
 ## 📋 Overview
