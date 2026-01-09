@@ -1,0 +1,78 @@
+MIT License
+## Author
+
+**Imad Eddine Dris**  
+Email: imadeddinedris@gmail.com
+
+Copyright (c) 2026 Elevator Control System Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Summary of Terms
+
+### You are FREE to:
+✅ Use - Use the software freely
+✅ Copy - Copy the software freely
+✅ Modify - Modify the software freely
+✅ Distribute - Distribute the software freely
+✅ Include - Include the software in your own projects
+
+### You MUST:
+📋 Include License - Include the license and copyright notice in all copies
+📋 State Changes - State significant changes made to the software
+
+### You CANNOT:
+❌ Hold Liable - Hold the author liable for damages
+❌ Use Trademark - Use the project's trademark without permission
+
+---
+
+## Educational Use
+
+This project is provided as-is for educational purposes. It is intended to help
+students and developers understand elevator scheduling algorithms and process
+scheduling concepts in operating systems.
+
+The author assumes no responsibility for:
+- Errors or omissions in the code
+- Damage or loss caused by using this software
+- Any direct or indirect damage
+
+---
+
+## Disclaimer
+
+This is an educational project and not intended for production use. While the
+code is functional for learning purposes, it has not been tested for use in
+real elevator systems.
+
+For production elevator control systems, please consult with certified elevator
+engineers and follow all local and international safety regulations.
+
+---
+
+## Commercial Use
+
+If you intend to use this code in a commercial product, you must:
+1. Include this license in your product
+2. State all modifications made to the original code
+3. Include the copyright notice
+
